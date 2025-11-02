@@ -1,0 +1,11 @@
+# AWS 認証情報（絶対に上げない！）
+.env
+.env.backup
+
+# 出力ファイル（毎回生成されるので不要）
+output/
+
+# Python キャッシュ
+__pycache__/
+*.pyc
+.DS_Store
